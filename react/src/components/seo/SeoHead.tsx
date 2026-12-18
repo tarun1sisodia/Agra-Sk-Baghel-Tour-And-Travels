@@ -376,7 +376,7 @@ export function SeoHead({
         },
         department: [
           {
-            "@type": "AutoRepair",
+            "@type": "TravelAgency",
             name: "Agra SK Baghel Commercial Fleet Garage",
             description: "Commercial Fleet Maintenance & Operations Garage",
             address: {
